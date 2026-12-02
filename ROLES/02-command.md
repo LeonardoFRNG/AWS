@@ -16,7 +16,7 @@ cat > confianza.json << 'EOF'
     "Principal": { "Service": "ec2.amazonaws.com" },
     "Action": "sts:AssumeRole"
   }]
-}
+}1!!!!
 EOF
 
 # Política de permisos: qué puede hacer (cambia <bucket> por el tuyo)
@@ -26,7 +26,7 @@ cat > permisos.json << 'EOF'
   "Statement": [{
     "Effect": "Allow",
     "Action": ["s3:GetObject"],
-    "Resource": "arn:aws:s3:::<bucket>/*"
+    "Resource": "arn:aws:s3:::reportes-leonardo-0404/*"
   }]
 }
 EOF
